@@ -1,0 +1,58 @@
+.f1-light-box {
+  background-color: #141416;
+  border: 2px solid #2c2c2e;
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.f1-light-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.f1-lamp {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #262629;
+  border: 2px solid #101012;
+  opacity: 0.35;
+  transition: opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.f1-lamp--red.f1-lamp--active {
+  background-color: #ff3b30;
+  opacity: 1;
+  box-shadow: 0 0 18px rgba(255, 59, 48, 0.8);
+}
+
+.f1-lamp--green.f1-lamp--active {
+  background-color: #30d158;
+  opacity: 1;
+  box-shadow: 0 0 18px rgba(48, 209, 88, 0.8);
+}
+
+.f1-status-badge {
+  margin-top: 0.25rem;
+  padding: 0.4rem 1.25rem;
+  border-radius: 999px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-size: 0.95rem;
+}
+
+.f1-status-badge--stop {
+  background-color: rgba(255, 59, 48, 0.15);
+  color: #ff453a;
+  border: 1px solid #ff453a;
+}
+
+.f1-status-badge--start {
+  background-color: rgba(48, 209, 88, 0.15);
+  color: #30d158;
+  border: 1px solid #30d158;
+}
